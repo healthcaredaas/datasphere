@@ -164,4 +164,4 @@ setupMicroApp({ app, appCode: 'datasphere-base', pages: getPagesLoader() })
 
 ## License
 
-MIT
+GNU General Public License v3.0 (GPL-3.0)
