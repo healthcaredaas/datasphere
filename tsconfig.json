@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "preserve",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "types": ["vite/client"]
+  },
+  "references": [
+    { "path": "./packages/shared/api" },
+    { "path": "./packages/shared/utils" },
+    { "path": "./packages/micro-app" },
+    { "path": "./apps/portal" },
+    { "path": "./apps/base" },
+    { "path": "./apps/database" },
+    { "path": "./apps/integration" },
+    { "path": "./apps/masterdata" },
+    { "path": "./apps/normalize" },
+    { "path": "./apps/quality" },
+    { "path": "./apps/hie" },
+    { "path": "./apps/data-service" },
+    { "path": "./apps/visualization" },
+    { "path": "./apps/template" }
+  ]
+}

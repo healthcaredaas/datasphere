@@ -1,0 +1,38 @@
+{
+  "name": "@datasphere/base",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "appCode": "datasphere-base",
+  "scripts": {
+    "dev": "vite --port 1801",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.js,.ts,.jsx,.tsx"
+  },
+  "dependencies": {
+
+    "@daas-fe/core": "workspace:*",
+    "@datasphere/api": "workspace:*",
+    "@datasphere/utils": "workspace:*",
+    "@datasphere/micro-app": "workspace:*",
+    "@smallwei/avue": "^3.7.0",
+    "@vueuse/core": "^10.9.0",
+    "element-plus": "^2.6.0",
+    "pinia": "^2.1.7",
+    "qs": "^6.12.0",
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.0",
+    "mockjs": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/qs": "^6.9.12",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "@vue/tsconfig": "^0.5.1",
+    "sass": "^1.71.0",
+    "typescript": "~5.4.0",
+    "vite": "^5.1.0",
+    "vue-tsc": "^2.0.0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "datasphere",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DataSphere - Data Management Platform Frontend",
+  "scripts": {
+    "dev": "pnpm --filter './apps/*' dev",
+    "dev:portal": "pnpm --filter @datasphere/portal dev",
+    "dev:base": "pnpm --filter @datasphere/base dev",
+    "dev:database": "pnpm --filter @datasphere/database dev",
+    "dev:integration": "pnpm --filter @datasphere/integration dev",
+    "dev:masterdata": "pnpm --filter @datasphere/masterdata dev",
+    "dev:normalize": "pnpm --filter @datasphere/normalize dev",
+    "dev:quality": "pnpm --filter @datasphere/quality dev",
+    "dev:hie": "pnpm --filter @datasphere/hie dev",
+    "dev:data-service": "pnpm --filter @datasphere/data-service dev",
+    "dev:visualization": "pnpm --filter @datasphere/visualization dev",
+    "build": "pnpm --filter './packages/*' build && pnpm --filter './apps/*' build",
+    "build:packages": "pnpm --filter './packages/*' build",
+    "lint": "eslint . --ext .vue,.js,.ts,.jsx,.tsx",
+    "format": "prettier --write \"**/*.{js,ts,vue,json,css,scss,md}\"",
+    "clean": "rm -rf node_modules && rm -rf **/node_modules && rm -rf **/dist"
+  },
+  "keywords": [
+    "datasphere",
+    "data-management",
+    "vue3",
+    "micro-frontend"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
